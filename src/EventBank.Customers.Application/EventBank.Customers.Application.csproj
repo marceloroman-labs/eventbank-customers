@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\EventBank.Customers.Domain\EventBank.Customers.Domain.csproj" />
+    <PackageReference Include="EventBank.BuildingBlocks.Application" />
+  </ItemGroup>
+</Project>

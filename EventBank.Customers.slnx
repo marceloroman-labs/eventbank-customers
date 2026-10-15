@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EventBank.Customers.Api/EventBank.Customers.Api.csproj" />
+    <Project Path="src/EventBank.Customers.Application/EventBank.Customers.Application.csproj" />
+    <Project Path="src/EventBank.Customers.Domain/EventBank.Customers.Domain.csproj" />
+    <Project Path="src/EventBank.Customers.Infrastructure/EventBank.Customers.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EventBank.Customers.Architecture.Tests/EventBank.Customers.Architecture.Tests.csproj" />
+    <Project Path="tests/EventBank.Customers.Domain.Tests/EventBank.Customers.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
