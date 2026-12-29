@@ -1,6 +1,6 @@
 # EventBank Customers
 
-The onboarding microservice of [EventBank](https://github.com/marcelo-roman/eventbank-platform). Someone who signed up in Keycloak applies to become a customer; an operator approves or rejects the application; the rest of the bank reacts to the decision.
+The onboarding microservice of [EventBank](https://github.com/marceloroman-labs/eventbank-platform). Someone who signed up in Keycloak applies to become a customer; an operator approves or rejects the application; the rest of the bank reacts to the decision.
 
 ## Domain
 
@@ -35,7 +35,7 @@ Rules live in the domain: `Cpf` checks both check digits and rejects repeated di
 
 ## Running
 
-Restore the EventBank packages from GitHub Packages or from the local feed (see [eventbank-accounts](https://github.com/marcelo-roman/eventbank-accounts#running)).
+Restore the EventBank packages from GitHub Packages or from the local feed (see [eventbank-accounts](https://github.com/marceloroman-labs/eventbank-accounts#running)).
 
 ```bash
 docker compose up -d
